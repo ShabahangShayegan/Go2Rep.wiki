@@ -23,7 +23,7 @@ If you encounter setup issues, bugs, or missing steps, please reach out for assi
 
 - **Precision Time Control**  
   Opens GoPro Labs' documentation for synchronizing camera time precisely.  
-  🔗 (https://gopro.github.io/labs/control/[text](url)/)
+  🔗 (https://gopro.github.io/labs/control/precisiontime/)
 
 - **Settings Control**  
   Provides access to QR-based camera settings customization.  
