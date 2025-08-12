@@ -101,4 +101,3 @@ Ensure that:
 - The correct **CUDA Toolkit** and drivers are installed
 
 
-If you want, I can also make a **compact GitHub version with callouts and emoji icons** so it’s visually easier to skim in the README. That tends to make technical setup sections much more approachable.
