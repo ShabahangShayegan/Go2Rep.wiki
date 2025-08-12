@@ -76,3 +76,28 @@ Once installed, create the environment using the provided `environment.yml` file
 conda env create -f environment.yml
 conda activate go2rep
 ```
+
+### 3. Dependencies
+
+- All **primary dependencies** are listed in the `environment.yml` file.
+- If you already have a compatible Python environment, you can install the dependencies manually from that file.
+- **Note:** There might be additional requirements depending on your workflow and hardware configuration that are not listed yet.
+
+---
+
+### 4. CUDA (Optional, for Manual Synchroniser)
+
+The **Manual Synchronisation** module uses **CUDA acceleration** for:
+
+- Real-time frame color inversion
+- Smooth GUI rendering
+
+✅ Tested with **CUDA 8.1+**
+
+Ensure that:
+
+- You have a compatible **NVIDIA GPU**
+- The correct **CUDA Toolkit** and drivers are installed
+
+
+If you want, I can also make a **compact GitHub version with callouts and emoji icons** so it’s visually easier to skim in the README. That tends to make technical setup sections much more approachable.
