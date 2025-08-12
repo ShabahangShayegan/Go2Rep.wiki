@@ -11,7 +11,7 @@ If you encounter setup issues, bugs, or missing steps, please reach out for assi
 
 ---
 
-### 1. Barcode Scanning & GoPro Wi-Fi Setup
+### 1. QR Barcode Scanning using GoPros
 
 
 
@@ -41,7 +41,7 @@ Directs users to the QR code generator for filename formatting.
 
 - **Naming Convention **  
 Example environment variable to define file naming:  
-```bash
+```
 oMBASE="[yyyymmdd_HHMMSS]-CAMERA02-"
 ```
 
@@ -51,7 +51,6 @@ Directs users to the QR code generator for filename formatting. 🔗 [Link](http
 
 
 ### 2. PC Wi-Fi Setup
-✅ Make sure **Wi-Fi access point (AP) mode** is enabled on your GoPro devices.
 
 For COHN WiFi connection Some system operations require **Wi-Fi scanning capability**:
 
@@ -70,29 +69,31 @@ Anaconda (or Miniconda) is required to set up the Python environment for Go2Rep.
 
 📄 Installation instructions: [Anaconda Documentation](https://docs.anaconda.com/free/anaconda/install/)  
 
-Once installed, create the environment using the provided `environment.yml` file:
+Once installed, create the environment using the provided instructions in in the Go2Rep main page:
 
 ```bash
-conda env create -f environment.yml
 conda activate go2rep
 ```
 
 ### 3. Dependencies
 
-- All **primary dependencies** are listed in the `environment.yml` file.
-- If you already have a compatible Python environment, you can install the dependencies manually from that file.
+- In the Anaconda compatible Python environment that is on the main page of the repo, all the dependencies exist.
 - **Note:** There might be additional requirements depending on your workflow and hardware configuration that are not listed yet.
 
 ---
 
-### 4. CUDA (Optional, for Manual Synchroniser)
+### 4. CUDA (for Manual Synchroniser)
+
+If you don't want to use this module you can deactivate this button by deleting everythhing which is defined in the following function 
+```
+def on_manual_sync(self):
+```
+Also don't import the manual sync function from Go2Rep.tools
 
 The **Manual Synchronisation** module uses **CUDA acceleration** for:
 
 - Real-time frame color inversion
 - Smooth GUI rendering
-
-✅ Tested with **CUDA 8.1+**
 
 Ensure that:
 
