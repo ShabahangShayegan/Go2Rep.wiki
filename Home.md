@@ -13,17 +13,21 @@ If you encounter setup issues, bugs, or missing steps, please reach out for assi
 
 ### 1. Barcode Scanning & GoPro Wi-Fi Setup
 
+
+
+✅ Ensure you can scan QR codes on your GoPro cameras **before** running the pipeline. In the other word install gopro labs firmware (https://gopro.github.io/labs/)
+
 **GoPro Labs QR Codes** are used for:
 
 **Help Popup Contents:**
 
 - **Precision Time Control**  
   Opens GoPro Labs' documentation for synchronizing camera time precisely.  
-  🔗 [View Documentation](https://gopro.github.io/labs/control/precisiontime/)
+  🔗 (https://gopro.github.io/labs/control/[text](url)/)
 
 - **Settings Control**  
   Provides access to QR-based camera settings customization.  
-  🔗 [View Documentation](https://gopro.github.io/labs/control/settings/)
+  🔗 (https://gopro.github.io/labs/control/settings/)
 
 - **Mocap Barcode**  
   Displays a motion capture barcode string
@@ -33,9 +37,9 @@ mVr10p30fNcNe0L2w40i8M8sMe0fL0
 
 - **Filename Convention QR Code**  
 Directs users to the QR code generator for filename formatting.  
-🔗 [View Documentation](https://gopro.github.io/labs/control/basename/)
+🔗 (https://gopro.github.io/labs/control/basename/)
 
-- **Naming Convention Sample**  
+- **Naming Convention **  
 Example environment variable to define file naming:  
 ```bash
 oMBASE="[yyyymmdd_HHMMSS]-CAMERA02-"
@@ -44,11 +48,7 @@ oMBASE="[yyyymmdd_HHMMSS]-CAMERA02-"
 -Filename Convention QR Code:
 Directs users to the QR code generator for filename formatting. 🔗 [Link](https://gopro.github.io/labs/control/basename/)
 
-Naming Convention Sample:
-Shows an example environment variable to define file naming:
-oMBASE="[yyyymmdd_HHMMSS]-CAMERA02-"
 
-✅ Ensure you can scan QR codes on your GoPro cameras **before** running the pipeline.  
 
 ### 2. PC Wi-Fi Setup
 ✅ Make sure **Wi-Fi access point (AP) mode** is enabled on your GoPro devices.
