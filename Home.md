@@ -101,6 +101,7 @@ def on_manual_sync(self):
 ```
 Also don't import the manual sync function from Go2Rep.tools
 
+---
 ### 5. GoPro Preview button
 This function only works on an english windows.
 
