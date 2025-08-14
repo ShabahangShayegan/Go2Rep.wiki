@@ -84,11 +84,6 @@ conda activate go2rep
 
 ### 4. CUDA (for Manual Synchroniser)
 
-If you don't want to use this module you can deactivate this button by deleting everythhing which is defined in the following function 
-```
-def on_manual_sync(self):
-```
-Also don't import the manual sync function from Go2Rep.tools
 
 The **Manual Synchronisation** module uses **CUDA acceleration** for:
 
@@ -99,5 +94,16 @@ Ensure that:
 
 - You have a compatible **NVIDIA GPU**
 - The correct **CUDA Toolkit** and drivers are installed
+
+If you don't want to use this module you can deactivate this button by deleting everythhing which is defined in the following function 
+```
+def on_manual_sync(self):
+```
+Also don't import the manual sync function from Go2Rep.tools
+
+### 5. GoPro Preview button
+This function only works on an english windows.
+
+
 
 
