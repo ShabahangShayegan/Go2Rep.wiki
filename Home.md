@@ -29,8 +29,8 @@ If you encounter setup issues, bugs, or missing steps, please reach out for assi
   Provides access to QR-based camera settings customization.  
   🔗 (https://gopro.github.io/labs/control/settings/)
 
-- **Mocap Barcode**  
-  Displays a motion capture barcode string
+-- **Mocap Barcode**  
+  Show a motion capture QR code string. Here is an example for 1080p and 30FPS
 ```
 mVr10p30fNcNe0L2w40i8M8sMe0fL0
 ```
