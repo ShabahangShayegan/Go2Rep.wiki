@@ -77,7 +77,7 @@ conda activate go2rep
 
 ### 3. Dependencies
 
-- In the Anaconda compatible Python environment that is on the main page of the repo, all the dependencies exist.
+The Anaconda-compatible Python environment, available for download from the repository’s main page, includes all required dependencies.
 - **Note:** There might be additional requirements depending on your workflow and hardware configuration that are not listed yet.
 
 ---
