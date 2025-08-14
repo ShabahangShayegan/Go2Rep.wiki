@@ -49,7 +49,7 @@ oMBASE="[yyyymmdd_HHMMSS]-CAMERA02-"
 Directs users to the QR code generator for filename formatting. 🔗 [Link](https://gopro.github.io/labs/control/basename/)
 
 
-
+---
 ### 2. PC Wi-Fi Setup
 
 For COHN WiFi connection Some system operations require **Wi-Fi scanning capability**:
