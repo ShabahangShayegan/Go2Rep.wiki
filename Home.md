@@ -103,7 +103,8 @@ Also don't import the manual sync function from Go2Rep.tools
 
 ---
 ### 5.English Windows (for GoPro Preview button)
-GoPro Preview function only works on an english windows.
+The GUI itself doesn't require english windows.
+GoPro Preview function only works on english windows.
 
 
 
